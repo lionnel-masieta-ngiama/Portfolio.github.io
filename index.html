@@ -1,1 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV – Lionnel MASIETA NGIAMA</title>
+<style>
+  :root {
+    --ink: #1c2430;
+    --muted: #5a6573;
+    --accent: #1f4e79;
+    --rule: #c9d1db;
+    --paper: #ffffff;
+    --bg: #eef1f5;
+  }
 
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Calibri", "Carlito", "Segoe UI", Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.45;
+  }
+
+  .page {
+    max-width: 210mm;
+    margin: 24px auto;
+    padding: 16mm 17mm;
+    background: var(--paper);
+    box-shadow: 0 2px 12px rgba(28, 36, 48, 0.12);
+  }
+
+  /* ----- En-tête ----- */
+  header {
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent);
+  }
+
+  header h1 {
+    margin: 0 0 4px;
+    font-size: 24pt;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: var(--accent);
+  }
+
+  .contact {
+    margin: 0;
+    color: var(--muted);
+    font-size: 10pt;
+  }
+
+  .contact span + span::before {
+    content: "|";
+    margin: 0 8px;
+    color: var(--rule);
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+
+  /* ----- Sections ----- */
+  section { margin-top: 16px; }
+
+  h2 {
+    margin: 0 0 8px;
+    padding-bottom: 3px;
+    font-size: 11.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--accent);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  p { margin: 0; }
+
+  .entry { margin-bottom: 10px; break-inside: avoid; }
+  .entry:last-child { margin-bottom: 0; }
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+  }
+
+  .org { font-weight: 700; }
+  .place { color: var(--muted); white-space: nowrap; }
+  .role { font-style: italic; }
+  .date { color: var(--muted); white-space: nowrap; }
+
+  ul {
+    margin: 4px 0 0;
+    padding-left: 18px;
+  }
+
+  li { margin-bottom: 2px; }
+  li::marker { color: var(--accent); }
+
+  /* ----- Compétences ----- */
+  dl { margin: 0; }
+  .skill { display: flex; gap: 8px; margin-bottom: 3px; }
+  .skill dt { font-weight: 700; min-width: 148px; flex-shrink: 0; }
+  .skill dd { margin: 0; }
+
+  /* ----- Mobile ----- */
+  @media (max-width: 640px) {
+    .page { margin: 0; padding: 20px 16px; box-shadow: none; }
+    header h1 { font-size: 20pt; }
+    .row { flex-direction: column; gap: 0; }
+    .place, .date { white-space: normal; }
+    .contact span { display: block; }
+    .contact span + span::before { content: none; }
+    .skill { flex-direction: column; gap: 0; }
+    .skill dt { min-width: 0; }
+  }
+
+  /* ----- Impression / PDF ----- */
+  @page { size: A4; margin: 0; }
+  @media print {
+    body { background: #fff; font-size: 10pt; }
+    .page { margin: 0; box-shadow: none; max-width: none; padding: 14mm 16mm; }
+    a { color: inherit; }
+    h2 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header>
+    <h1>Lionnel MASIETA NGIAMA</h1>
+    <p class="contact">
+      <span>Clermont-Ferrand</span>
+      <span><a href="tel:+33767754712">+33767754712</a></span>
+      <span><a href="mailto:lionnelmasieta04@gmail.com">lionnelmasieta04@gmail.com</a></span>
+      <span><a href="#" rel="noopener">LinkedIn</a></span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Profil professionnel</h2>
+    <p>
+      Étudiant en Master 1 Analyse économique et de projets (parcours Magistère) à l’École d’économie de
+      l’Université Clermont Auvergne, avec deux ans d’expérience en tant qu’assistant de recherche et deux mois
+      en tant qu’assistant stagiaire en suivi et évaluation de projets. Ma formation me permet de contribuer à
+      la conception de solutions concrètes adaptées aux enjeux économiques et sociaux actuels.
+    </p>
+  </section>
+
+  <section>
+    <h2>Formations</h2>
+
+    <div class="entry">
+      <div class="row">
+        <span class="org">CERDI – Université Clermont Auvergne</span>
+        <span class="place">Clermont-Ferrand, France</span>
+      </div>
+      <div class="row">
+        <span class="role">Master 1 (en cours) en Analyse économique et Analyse de projets</span>
+        <span class="date">Depuis sept. 2026</span>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="org">Université Clermont Auvergne</span>
+        <span class="place">Clermont-Ferrand, France</span>
+      </div>
+      <div class="row">
+        <span class="role">Licence en Analyse des politiques économiques</span>
+        <span class="date">sept. 2024 – juin 2026</span>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="org">Université de Kinshasa</span>
+        <span class="place">Kinshasa, RD Congo</span>
+      </div>
+      <div class="row">
+        <span class="role">Graduat en Économie et Gestion</span>
+        <span class="date">sept. 2018 – juil. 2022</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Expériences professionnelles</h2>
+
+    <div class="entry">
+      <div class="row">
+        <span class="org">Laboratoire de recherche en sciences économiques et de gestion (Larseg)</span>
+        <span class="place">Kinshasa, RD Congo</span>
+      </div>
+      <div class="row">
+        <span class="role">Assistant de recherche</span>
+        <span class="date">juil. 2022 – août 2024</span>
+      </div>
+      <ul>
+        <li>Élaboration de questionnaires d’enquête ciblés et supervision de la collecte de données sur le terrain</li>
+        <li>Rédaction de revues de littérature complètes à l’appui des projets de recherche</li>
+        <li>Nettoyage, structuration et analyse de jeux de données d’enquête avec Stata et R</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="org">Fonds de promotion de l’industrie (FPI)</span>
+        <span class="place">Kinshasa, RD Congo</span>
+      </div>
+      <div class="row">
+        <span class="role">Assistant stagiaire, Suivi et évaluation de projets</span>
+        <span class="date">juil. 2023 – sept. 2023</span>
+      </div>
+      <ul>
+        <li>Suivi de la performance financière et opérationnelle des projets industriels financés</li>
+        <li>Audit et suivi des paiements de la taxe de promotion industrielle pour les projets actifs du portefeuille</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="org">Bethel Low-Cost</span>
+        <span class="place">Kinshasa, RD Congo</span>
+      </div>
+      <div class="row">
+        <span class="role">Courtier</span>
+        <span class="date">nov. 2021 – avr. 2022</span>
+      </div>
+      <ul>
+        <li>Persuasion de clients pour l’achat de terminaux et proposition de services financiers</li>
+        <li>Entretien de relations cordiales avec les partenaires de l’entreprise</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projets académiques</h2>
+    <ul>
+      <li>Analyse comparative de la pauvreté : les cas de la Guinée-Bissau et du Sénégal (2018 et 2022), [données EHCVM]</li>
+      <li>Impact des flux migratoires (entrants/sortants) sur la croissance économique</li>
+      <li>Déterminants du bonheur en Afrique : une cartographie de similarité | Projet personnel</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Compétences</h2>
+    <dl>
+      <div class="skill">
+        <dt>Langues</dt>
+        <dd>Anglais (courant) | Français (natif)</dd>
+      </div>
+      <div class="skill">
+        <dt>Logiciels</dt>
+        <dd>Pack Office ; SPSS ; Stata ; R ; EViews ; Kobo Collect ; Google Forms et Microsoft Forms</dd>
+      </div>
+      <div class="skill">
+        <dt>Méthodes quantitatives</dt>
+        <dd>Analyse économétrique ; modélisation statistique ; analyse de données d’enquête</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul>
+      <li>Utiliser Power BI avec Excel (LinkedIn Learning, juillet 2025)</li>
+      <li>Programmation avec R (Udemy, mai 2025)</li>
+      <li>Excel pour les entreprises (Macquarie University, Coursera, décembre 2022)</li>
+      <li>English for career development (University of Pennsylvania, Coursera, octobre 2022)</li>
+    </ul>
+  </section>
+
+</main>
+</body>
+</html>
